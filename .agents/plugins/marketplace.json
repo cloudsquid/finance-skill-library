@@ -1,0 +1,20 @@
+{
+  "name": "cloudsquid",
+  "interface": {
+    "displayName": "cloudsquid"
+  },
+  "plugins": [
+    {
+      "name": "finance-skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/cloudsquid/finance-skill-library.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Finance"
+    }
+  ]
+}

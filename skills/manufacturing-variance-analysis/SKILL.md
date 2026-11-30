@@ -1,6 +1,6 @@
 ---
 name: manufacturing-variance-analysis
-description: Calculates and explains standard cost variances in a manufacturing environment: purchase price variance (PPV), material usage, labor rate and efficiency, overhead spending and absorption/volume, yield and scrap, and production order variances. Use whenever the user mentions PPV, standard cost, manufacturing variances, absorption, under/over-absorbed overhead, yield loss, scrap, production order variance, plant P&L or cost of goods sold not matching standard.
+description: "Calculates and explains standard cost variances in a manufacturing environment: purchase price variance (PPV), material usage, labor rate and efficiency, overhead spending and absorption/volume, yield and scrap, and production order variances. Use whenever the user mentions PPV, standard cost, manufacturing variances, absorption, under/over-absorbed overhead, yield loss, scrap, production order variance, plant P&L or cost of goods sold not matching standard."
 ---
 
 # Standard Cost & Manufacturing Variances

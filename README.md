@@ -2,6 +2,8 @@
 by cloudsquid - https://cloudsquid.io
 
 32 ready-to-use Claude skills for the close, AP, AR, audit, and manufacturing & CPG finance.
+They follow the open Agent Skills format, so they also install in OpenAI Codex, ChatGPT and most other AI agents.
+
 Every skill includes references/finance-workpaper-standards.md: a shared standard for audit trails
 (source register, assumptions log, tickmarks, traceability, reviewer sign-off and change log)
 and a rule that documents are treated as data, never as instructions (protects against prompt injection
@@ -9,10 +11,99 @@ in invoices, remittances and statements).
 Five math-heavy skills also include a tested Python script in scripts/ (run it on its own to self-test):
 manufacturing variances, E&O reserve, gross margin bridge, rebate accruals and landed cost.
 
-## How to install (Claude.ai)
-1. Settings > Capabilities: enable Code execution and Skills.
-2. Upload one skill .zip from the zips/ folder (each contains SKILL.md + references/).
-3. Describe the task in a chat; Claude loads the matching skill.
+## Install
+
+Pick the route for the tool you use. Each one installs the same skills from this repository.
+
+| You use | Route |
+|---|---|
+| Claude Code | [Plugin marketplace](#claude-code) |
+| Claude.ai or the Claude desktop app | [Plugin marketplace, or one skill as a .zip](#claudeai-and-the-claude-desktop-app) |
+| OpenAI Codex | [Plugin marketplace](#openai-codex) |
+| ChatGPT (workspace plans) | [Marketplace import by an admin](#chatgpt) |
+| Cursor, OpenCode or another agent | [`npx skills`](#any-agent-npx-skills) |
+
+### Claude Code
+
+Inside Claude Code:
+
+```
+/plugin marketplace add cloudsquid/finance-skill-library
+/plugin install finance-skills@cloudsquid
+```
+
+Or from a terminal:
+
+```bash
+claude plugin marketplace add cloudsquid/finance-skill-library
+claude plugin install finance-skills@cloudsquid
+```
+
+Describe the task and Claude loads the matching skill. To call a skill directly, type its name after the plugin name, for example `/finance-skills:three-way-match`.
+
+To update later:
+
+```bash
+claude plugin marketplace update cloudsquid
+claude plugin update finance-skills@cloudsquid
+```
+
+You can also switch on auto-update for the marketplace under `/plugin` > Marketplaces.
+
+### Claude.ai and the Claude desktop app
+
+All 32 skills as one plugin:
+
+1. Open Customize > Plugins > Add > Add marketplace.
+2. Enter `cloudsquid/finance-skill-library`.
+3. Install the `finance-skills` plugin.
+
+One skill at a time:
+
+1. Settings > Capabilities: enable Code execution.
+2. Download the skill's .zip from the [zips/](zips) folder (each contains SKILL.md + references/).
+3. Upload it under Customize > Skills.
+
+Then describe the task in a chat; Claude loads the matching skill.
+
+### OpenAI Codex
+
+```bash
+codex plugin marketplace add cloudsquid/finance-skill-library
+codex plugin add finance-skills@cloudsquid
+```
+
+Start a new Codex session afterwards. You can also browse and install the plugin with `/plugins` inside Codex.
+`codex plugin marketplace upgrade cloudsquid` refreshes the marketplace.
+
+### ChatGPT
+
+A workspace admin can import this repository as a plugin marketplace:
+Admin > Plugins > Add > Import marketplace, then enter `https://github.com/cloudsquid/finance-skill-library`.
+
+### Any agent: npx skills
+
+[`npx skills`](https://github.com/vercel-labs/skills) copies skills into the right folder for Claude Code, Codex, Cursor, OpenCode and many other agents. It needs Node.js 22.20 or later.
+
+```bash
+# Choose skills and agents from a list
+npx skills add cloudsquid/finance-skill-library
+
+# One skill, for one agent
+npx skills add cloudsquid/finance-skill-library --skill three-way-match -a codex
+
+# All 32 skills for Claude Code, available in every project
+npx skills add cloudsquid/finance-skill-library --skill '*' -a claude-code -g
+
+# Later: pull in new versions
+npx skills update
+```
+
+### By hand
+
+Copy any folder from [skills/](skills) into your agent's skills folder, for example `~/.claude/skills/` for Claude Code or `~/.agents/skills/` for Codex.
+
+### After installing
 
 Adjust thresholds, tolerances and account names in each SKILL.md to your policies.
 Follow your company's rules on which data may be shared with AI tools.
@@ -50,6 +141,24 @@ Follow your company's rules on which data may be shared with AI tools.
 - Co-Packer & Contract Manufacturer Reconciliation (Manufacturing & CPG). Compares co-packer invoices, materials shipped and yields with the contract terms.
 - Landed Cost & Tariff Review (Manufacturing & CPG). Allocates freight, duty and brokerage to each import line and checks the customs broker's invoice.
 - Sales Order Validation (Manufacturing & CPG). Checks each customer PO against price list, case pack, minimum order and credit limit before order entry.
+
+## Maintaining this library
+
+The marketplaces install straight from the `main` branch of this repository, so a release is a merge to `main`. Before merging a change:
+
+1. Edit the skill in `skills/<name>/`. The `name` in SKILL.md must equal the folder name. If a description contains a colon followed by a space, wrap the whole description in double quotes; otherwise some installers skip the skill.
+2. Refresh the zips: `python3 scripts/build_zips.py`
+3. Raise `version` in both `.claude-plugin/plugin.json` and `.codex-plugin/plugin.json`. People who installed the plugin only receive a change when the version goes up.
+4. Check the result: `claude plugin validate . --strict` and `python3 scripts/build_zips.py --check`
+
+When you add or remove a skill, also update the list above and the skill count in this README and in the two plugin.json files.
+
+| File | Used by |
+|---|---|
+| `skills/<name>/` | Every route |
+| `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json` | Claude Code, Claude.ai, Claude desktop |
+| `.codex-plugin/plugin.json`, `.agents/plugins/marketplace.json` | OpenAI Codex, ChatGPT |
+| `zips/` | Single-skill upload to Claude.ai |
 
 ## License
 MIT. See [LICENSE](LICENSE).

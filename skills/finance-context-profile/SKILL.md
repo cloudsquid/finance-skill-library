@@ -1,6 +1,6 @@
 ---
 name: finance-context-profile
-description: Creates and maintains a one-time Finance Context Profile (finance-context-profile.md) that every other finance skill reads instead of asking the same questions again: entities, accounting framework, currencies, ERP and systems, chart of accounts mappings, materiality and thresholds, approval matrix, close calendar, owners and key policies. Use whenever the user wants to set up, configure, onboard or update their company context, says 'set up my finance profile', 'company settings', 'our thresholds', 'our approval matrix', 'chart of accounts', or starts using the skill library for the first time.
+description: "Creates and maintains a one-time Finance Context Profile (finance-context-profile.md) that every other finance skill reads instead of asking the same questions again: entities, accounting framework, currencies, ERP and systems, chart of accounts mappings, materiality and thresholds, approval matrix, close calendar, owners and key policies. Use whenever the user wants to set up, configure, onboard or update their company context, says 'set up my finance profile', 'company settings', 'our thresholds', 'our approval matrix', 'chart of accounts', or starts using the skill library for the first time."
 ---
 
 # Finance Context Profile

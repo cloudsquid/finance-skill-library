@@ -1,6 +1,6 @@
 ---
 name: revenue-leakage-audit
-description: Audits billing against contracts, price lists and orders to find revenue leakage: wrong prices, missed price increases, unbilled shipments or services, unapplied surcharges, excess discounts and rebates paid in error. Use whenever the user mentions revenue leakage, billing errors, pricing audit, contract compliance, unbilled revenue, margin leakage or rebate audits.
+description: "Audits billing against contracts, price lists and orders to find revenue leakage: wrong prices, missed price increases, unbilled shipments or services, unapplied surcharges, excess discounts and rebates paid in error. Use whenever the user mentions revenue leakage, billing errors, pricing audit, contract compliance, unbilled revenue, margin leakage or rebate audits."
 ---
 
 # Revenue & Pricing Leakage Audit

@@ -1,0 +1,24 @@
+{
+  "name": "finance-skills",
+  "version": "1.0.0",
+  "description": "32 skills for controllers and accountants: month-end close, reconciliations, AP, AR, audit prep, and manufacturing & CPG finance. Each one produces a workpaper a reviewer can sign off.",
+  "author": {
+    "name": "cloudsquid",
+    "url": "https://cloudsquid.io"
+  },
+  "homepage": "https://cloudsquid.io",
+  "repository": "https://github.com/cloudsquid/finance-skill-library",
+  "license": "MIT",
+  "icon": "./assets/icon.png",
+  "keywords": [
+    "finance",
+    "accounting",
+    "month-end-close",
+    "reconciliation",
+    "accounts-payable",
+    "accounts-receivable",
+    "audit",
+    "manufacturing",
+    "cpg"
+  ]
+}

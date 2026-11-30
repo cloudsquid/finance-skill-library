@@ -1,6 +1,6 @@
 ---
 name: consolidation
-description: Prepares group consolidation from entity trial balances: currency translation with CTA proof, intercompany eliminations (balances, revenue/cost, dividends, investment/equity), elimination of unrealized profit in inventory, non-controlling interests (NCI) and a consolidated trial balance that ties. Use whenever the user mentions consolidation, Konsolidierung, group accounts, Konzernabschluss, eliminations, unrealized profit, Zwischengewinneliminierung, CTA, translation reserve, NCI or minority interest.
+description: "Prepares group consolidation from entity trial balances: currency translation with CTA proof, intercompany eliminations (balances, revenue/cost, dividends, investment/equity), elimination of unrealized profit in inventory, non-controlling interests (NCI) and a consolidated trial balance that ties. Use whenever the user mentions consolidation, Konsolidierung, group accounts, Konzernabschluss, eliminations, unrealized profit, Zwischengewinneliminierung, CTA, translation reserve, NCI or minority interest."
 ---
 
 # Consolidation & Eliminations

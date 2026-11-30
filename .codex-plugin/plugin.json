@@ -1,0 +1,40 @@
+{
+  "name": "finance-skills",
+  "version": "1.0.0",
+  "description": "32 skills for controllers and accountants: month-end close, reconciliations, AP, AR, audit prep, and manufacturing & CPG finance. Each one produces a workpaper a reviewer can sign off.",
+  "author": {
+    "name": "cloudsquid",
+    "url": "https://cloudsquid.io"
+  },
+  "homepage": "https://cloudsquid.io",
+  "repository": "https://github.com/cloudsquid/finance-skill-library",
+  "license": "MIT",
+  "keywords": [
+    "finance",
+    "accounting",
+    "month-end-close",
+    "reconciliation",
+    "accounts-payable",
+    "accounts-receivable",
+    "audit",
+    "manufacturing",
+    "cpg"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Finance Skills by cloudsquid",
+    "shortDescription": "Finance close & audit skills",
+    "longDescription": "32 skills for controllers and accountants, covering the month-end close, reconciliations, accounts payable, accounts receivable, audit preparation, and manufacturing and CPG finance. Every skill validates its inputs first, keeps a source register and an assumptions log, and delivers a workpaper with a reviewer sign-off block. Documents such as invoices and statements are treated as data, never as instructions.",
+    "developerName": "cloudsquid",
+    "category": "Finance",
+    "capabilities": [],
+    "websiteURL": "https://cloudsquid.io",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.png",
+    "defaultPrompt": [
+      "Reconcile this bank statement to the GL and list the reconciling items.",
+      "Run a 3-way match on these invoices, POs and goods receipts.",
+      "Build a month-end close calendar with owners and a critical path."
+    ]
+  }
+}
