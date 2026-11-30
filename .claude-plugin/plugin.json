@@ -9,6 +9,7 @@
   "homepage": "https://cloudsquid.io",
   "repository": "https://github.com/cloudsquid/finance-skill-library",
   "license": "MIT",
+  "icon": "./assets/icon.png",
   "keywords": [
     "finance",
     "accounting",

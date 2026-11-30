@@ -29,6 +29,8 @@
     "category": "Finance",
     "capabilities": [],
     "websiteURL": "https://cloudsquid.io",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.png",
     "defaultPrompt": [
       "Reconcile this bank statement to the GL and list the reconciling items.",
       "Run a 3-way match on these invoices, POs and goods receipts.",
