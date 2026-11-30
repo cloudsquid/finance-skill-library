@@ -67,7 +67,7 @@ Start the chat reply with a 3 to 5 line summary for the controller: result, numb
 ## 5. Guardrails specific to this skill
 - Flags are risk indicators, not conclusions; an entry is only an exception after the support has been checked
 - Respect data protection when listing users; show user IDs and roles, not personal details beyond what review needs
-- Claude prepares; a human reviews, approves and posts. Nothing is sent, posted or changed in a system without explicit user confirmation.
+- The AI assistant prepares; a human reviews, approves and posts. Nothing is sent, posted or changed in a system without explicit user confirmation.
 
 ## 6. Stop and escalate when
 - Entries without support or approval above materiality

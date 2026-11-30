@@ -58,7 +58,7 @@ Start the chat reply with a 3 to 5 line summary for the controller: result, numb
 
 ## 5. Guardrails specific to this skill
 - Document the process as it actually runs; mark differences from policy as gaps instead of writing the policy version
-- Claude prepares; a human reviews, approves and posts. Nothing is sent, posted or changed in a system without explicit user confirmation.
+- The AI assistant prepares; a human reviews, approves and posts. Nothing is sent, posted or changed in a system without explicit user confirmation.
 
 ## 6. Stop and escalate when
 - A key control has no evidence

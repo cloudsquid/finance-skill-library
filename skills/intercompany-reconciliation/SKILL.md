@@ -61,7 +61,7 @@ Start the chat reply with a 3 to 5 line summary for the controller: result, numb
 ## 5. Guardrails specific to this skill
 - Never force an elimination to net zero by booking the difference to one entity without a documented cause
 - Transfer pricing and tax questions are flagged, not decided
-- Claude prepares; a human reviews, approves and posts. Nothing is sent, posted or changed in a system without explicit user confirmation.
+- The AI assistant prepares; a human reviews, approves and posts. Nothing is sent, posted or changed in a system without explicit user confirmation.
 
 ## 6. Stop and escalate when
 - Unexplained IC difference above materiality

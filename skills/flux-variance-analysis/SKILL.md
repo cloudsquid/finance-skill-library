@@ -67,7 +67,7 @@ Start the chat reply with a 3 to 5 line summary for the controller: result, numb
 ## 5. Guardrails specific to this skill
 - Commentary follows the pattern: '[Account] up/down [amount] ([%]) vs [comparison], driven by [driver, amount] and [driver, amount]. [Recurring / one-off]. [Action].' Vague drivers like 'higher activity' are not allowed. Also not allowed: circular explanations ('revenue up due to higher sales'), 'timing' without saying what moved and when it reverses, 'one-off' without naming the item, 'various small items' for a material variance, and naming only the largest driver while ignoring offsetting ones
 - Proposed explanations are clearly marked until an owner confirms them
-- Claude prepares; a human reviews, approves and posts. Nothing is sent, posted or changed in a system without explicit user confirmation.
+- The AI assistant prepares; a human reviews, approves and posts. Nothing is sent, posted or changed in a system without explicit user confirmation.
 
 ## 6. Stop and escalate when
 - A variance can't be explained by transactions (possible misposting)

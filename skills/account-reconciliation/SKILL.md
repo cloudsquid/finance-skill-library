@@ -87,7 +87,7 @@ Start the chat reply with a 3 to 5 line summary for the controller: result, numb
 - Timing items older than 60 days are reclassified as Unknown and escalated, not carried forward silently
 - Every reconciling item needs a document ref or a named owner
 - Flag reconciliations that look complete but aren't: a single 'Other' or 'Miscellaneous' line forcing the rec to zero; source documents dated differently from the GL balance; prior-period items not rolled forward; write-offs with no stated threshold
-- Claude prepares; a human reviews, approves and posts. Nothing is sent, posted or changed in a system without explicit user confirmation.
+- The AI assistant prepares; a human reviews, approves and posts. Nothing is sent, posted or changed in a system without explicit user confirmation.
 
 ## 6. Stop and escalate when
 - Unexplained difference above materiality

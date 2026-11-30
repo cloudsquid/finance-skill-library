@@ -80,7 +80,7 @@ Start the chat reply with a 3 to 5 line summary for the controller: result, numb
 - A task is complete only when the evidence link is present and a reviewer has signed off; 'done' without evidence is shown as 'Unverified'
 - Never change task owners or deadlines without the user's confirmation
 - Do not message team members directly; draft messages for the user to send
-- Claude prepares; a human reviews, approves and posts. Nothing is sent, posted or changed in a system without explicit user confirmation.
+- The AI assistant prepares; a human reviews, approves and posts. Nothing is sent, posted or changed in a system without explicit user confirmation.
 
 ## 6. Stop and escalate when
 - Target close day is at risk

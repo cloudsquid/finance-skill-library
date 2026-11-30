@@ -63,7 +63,7 @@ Start the chat reply with a 3 to 5 line summary for the controller: result, numb
 ## 5. Guardrails specific to this skill
 - Low-confidence matches are proposed, never auto-applied
 - Unearned discounts taken by customers are treated as short pays, not accepted
-- Claude prepares; a human reviews, approves and posts. Nothing is sent, posted or changed in a system without explicit user confirmation.
+- The AI assistant prepares; a human reviews, approves and posts. Nothing is sent, posted or changed in a system without explicit user confirmation.
 
 ## 6. Stop and escalate when
 - Unidentified receipts above materiality older than 5 days

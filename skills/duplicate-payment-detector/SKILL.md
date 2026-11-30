@@ -73,7 +73,7 @@ Start the chat reply with a 3 to 5 line summary for the controller: result, numb
 - Findings are 'potential duplicates' until confirmed against both source documents
 - Recovery letters are drafts; the user sends them
 - Totals reported separately by confidence level; never summed into one headline without the split
-- Claude prepares; a human reviews, approves and posts. Nothing is sent, posted or changed in a system without explicit user confirmation.
+- The AI assistant prepares; a human reviews, approves and posts. Nothing is sent, posted or changed in a system without explicit user confirmation.
 
 ## 6. Stop and escalate when
 - Duplicate vendors sharing bank accounts with employees or other vendors

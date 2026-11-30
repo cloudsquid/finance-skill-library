@@ -68,7 +68,7 @@ Start the chat reply with a 3 to 5 line summary for the controller: result, numb
 - Don't adjust book to count until variances above threshold are investigated
 - Recounts by someone other than the original counter
 - Gains and losses shown gross, not netted
-- Claude prepares; a human reviews, approves and posts. Nothing is sent, posted or changed in a system without explicit user confirmation.
+- The AI assistant prepares; a human reviews, approves and posts. Nothing is sent, posted or changed in a system without explicit user confirmation.
 
 ## 6. Stop and escalate when
 - Net variance above materiality
