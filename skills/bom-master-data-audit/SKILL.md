@@ -1,6 +1,6 @@
 ---
 name: bom-master-data-audit
-description: Audits bills of materials, routings and item master data in the ERP for errors that distort costs, pricing and inventory: unit of measure conversions, outdated standard costs, scrap factors, missing components, inactive items, duplicate items and pricing conditions. Use whenever the user mentions BOM, bill of materials, item master, material master, master data quality, routing, unit of measure, standard cost wrong, or uploads an ERP master data export.
+description: "Audits bills of materials, routings and item master data in the ERP for errors that distort costs, pricing and inventory: unit of measure conversions, outdated standard costs, scrap factors, missing components, inactive items, duplicate items and pricing conditions. Use whenever the user mentions BOM, bill of materials, item master, material master, master data quality, routing, unit of measure, standard cost wrong, or uploads an ERP master data export."
 ---
 
 # BOM & Item Master Data Audit

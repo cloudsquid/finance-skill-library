@@ -1,6 +1,6 @@
 ---
 name: fixed-assets-capex
-description: Maintains the fixed asset roll-forward and reconciles it to the GL: additions, disposals, transfers, depreciation, construction in progress (CIP/Anlagen im Bau), capitalize-vs-expense decisions, useful lives and impairment indicators. Use whenever the user mentions fixed assets, asset register, Anlagenbuchhaltung, capex, capitalization, CIP, AuC, depreciation, disposals, asset roll-forward or impairment.
+description: "Maintains the fixed asset roll-forward and reconciles it to the GL: additions, disposals, transfers, depreciation, construction in progress (CIP/Anlagen im Bau), capitalize-vs-expense decisions, useful lives and impairment indicators. Use whenever the user mentions fixed assets, asset register, Anlagenbuchhaltung, capex, capitalization, CIP, AuC, depreciation, disposals, asset roll-forward or impairment."
 ---
 
 # Fixed Assets & Capex

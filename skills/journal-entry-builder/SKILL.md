@@ -1,6 +1,6 @@
 ---
 name: journal-entry-builder
-description: Drafts journal entries with full support: accruals, prepaid amortization, deferred revenue releases, reclassifications, allocations, reversals and corrections. Use whenever the user says JE, journal entry, book an entry, accrue, accrual, prepaid, amortize, reclass, allocate, true-up, reverse, or describes a transaction and asks how to record it.
+description: "Drafts journal entries with full support: accruals, prepaid amortization, deferred revenue releases, reclassifications, allocations, reversals and corrections. Use whenever the user says JE, journal entry, book an entry, accrue, accrual, prepaid, amortize, reclass, allocate, true-up, reverse, or describes a transaction and asks how to record it."
 ---
 
 # Journal Entry & Accrual Builder

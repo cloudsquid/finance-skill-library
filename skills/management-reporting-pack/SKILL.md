@@ -1,6 +1,6 @@
 ---
 name: management-reporting-pack
-description: Builds the monthly management/board reporting pack: KPI summary, P&L, balance sheet and cash flow highlights, cash runway, and narrative. Use whenever the user mentions management accounts, monthly reporting, board pack, investor update, CFO report, KPI dashboard or 'summarize the month'.
+description: "Builds the monthly management/board reporting pack: KPI summary, P&L, balance sheet and cash flow highlights, cash runway, and narrative. Use whenever the user mentions management accounts, monthly reporting, board pack, investor update, CFO report, KPI dashboard or 'summarize the month'."
 ---
 
 # Management Reporting Pack

@@ -1,6 +1,6 @@
 ---
 name: co-packer-reconciliation
-description: Reconciles co-packer, co-manufacturer and toll manufacturer activity: conversion fee invoices vs. contract rates, materials supplied vs. consumed vs. on hand, yield and scrap vs. allowances, and extra charges. Use whenever the user mentions co-packer, co-man, contract manufacturer, toll manufacturing, conversion fees, consigned materials at a supplier, Lohnfertigung, or reconciling third-party production.
+description: "Reconciles co-packer, co-manufacturer and toll manufacturer activity: conversion fee invoices vs. contract rates, materials supplied vs. consumed vs. on hand, yield and scrap vs. allowances, and extra charges. Use whenever the user mentions co-packer, co-man, contract manufacturer, toll manufacturing, conversion fees, consigned materials at a supplier, Lohnfertigung, or reconciling third-party production."
 ---
 
 # Co-Packer & Contract Manufacturer Reconciliation

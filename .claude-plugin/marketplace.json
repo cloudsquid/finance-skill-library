@@ -1,0 +1,18 @@
+{
+  "name": "cloudsquid",
+  "owner": {
+    "name": "cloudsquid",
+    "url": "https://cloudsquid.io"
+  },
+  "metadata": {
+    "description": "Finance operations skills from cloudsquid"
+  },
+  "plugins": [
+    {
+      "name": "finance-skills",
+      "source": "./",
+      "description": "32 skills for controllers and accountants: month-end close, reconciliations, AP, AR, audit prep, and manufacturing & CPG finance. Each one produces a workpaper a reviewer can sign off.",
+      "category": "finance"
+    }
+  ]
+}
