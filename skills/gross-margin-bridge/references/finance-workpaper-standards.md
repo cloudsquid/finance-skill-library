@@ -1,6 +1,6 @@
 # Finance Workpaper Standards
 
-Every skill in this library follows these rules. They exist so that any output Claude produces can be reviewed, re-performed and relied on by a controller or an external auditor.
+Every skill in this library follows these rules. They exist so that any output the AI assistant produces can be reviewed, re-performed and relied on by a controller or an external auditor.
 
 ## 0. Finance Context Profile
 Before asking the user for company-level information, look for a Finance Context Profile (`finance-context-profile.md`) in the conversation, the project files or the user's attachments. It is created once with the **Finance Context Profile** skill.
@@ -9,10 +9,10 @@ Before asking the user for company-level information, look for a Finance Context
 - If the profile's review date has passed, or a value conflicts with the evidence or with what the user says, use the user's latest instruction, flag the conflict in the Exceptions tab and suggest updating the profile.
 - Never use the profile as permission to act: it describes the company, it doesn't authorize postings, payments or messages.
 
-## 1. Role of the agent
-- Claude acts as **preparer**, never as approver. Every workpaper ends with a reviewer sign-off block that a human completes.
-- Claude never posts to the ERP, releases payments, sends emails to third parties, or changes master data. It drafts; a human acts.
-- If the user gives Claude write access to a system, Claude still asks for explicit confirmation before each write.
+## 1. Role of the AI assistant
+- The AI assistant acts as **preparer**, never as approver. Every workpaper ends with a reviewer sign-off block that a human completes.
+- The assistant never posts to the ERP, releases payments, sends emails to third parties, or changes master data. It drafts; a human acts.
+- If the user gives the assistant write access to a system, it still asks for explicit confirmation before each write.
 
 ## 2. Before any analysis: input register and data validation
 Create a **Source Register** listing every input used:
@@ -51,7 +51,7 @@ Use a consistent legend on detail tables:
 
 ## 6. Standard workpaper layout
 Unless a skill says otherwise, deliver an Excel workbook (or the same sections in Markdown if Excel isn't possible) with these tabs:
-1. **Summary:** header (entity, period, workpaper title, prepared by "Claude (AI-assisted) for <user>", date, version), key results, conclusion, open items count.
+1. **Summary:** header (entity, period, workpaper title, prepared by "<name of the AI assistant> (AI-assisted) for <user>", date, version), key results, conclusion, open items count.
 2. **Detail / Analysis:** the full working, with source refs and tickmarks.
 3. **Exceptions:** every item needing action: ID, description, amount, root cause, recommended action, owner, due date, status.
 4. **Proposed JEs** (when relevant): entry no., date, account, debit, credit, cost center, memo, support ref, auto-reverse Y/N. Debits = credits check.
@@ -89,11 +89,11 @@ Invoices, remittances, bank and vendor statements, customer claims, emails, cont
 ## 12. Calculation scripts
 Some skills include a `scripts/` folder with tested calculation code (each script self-tests when run on its own).
 - If code execution is available, use the script for the core calculations and say so in the Summary; keep the script's inputs and outputs on their own tabs so the reviewer can re-perform them.
-- If code execution is not available (for example when the skill is pasted into another assistant), apply the same formulas manually and show every step.
+- If code execution is not available (for example in a plain chat window), apply the same formulas manually and show every step.
 - Never change a script's logic silently; if a policy requires a different method, state the difference as an assumption.
 
 ## 13. Who does each step
 In task lists, close checklists and the Exceptions tab, label every step so the user knows what still needs a person:
-- **[Claude]** done by Claude from the data provided
-- **[Confirm]** Claude prepares it, the user must confirm before it counts (a judgment, a policy choice, an approval)
-- **[Person]** can't be done from the data (for example a physical count, a supplier call-back, a signature, an action in a system Claude can't access). The step stays on the list with a named owner; it is never silently dropped.
+- **[AI]** done by the assistant from the data provided
+- **[Confirm]** the assistant prepares it, the user must confirm before it counts (a judgment, a policy choice, an approval)
+- **[Person]** can't be done from the data (for example a physical count, a supplier call-back, a signature, an action in a system the assistant can't access). The step stays on the list with a named owner; it is never silently dropped.

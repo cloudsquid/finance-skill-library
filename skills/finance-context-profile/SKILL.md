@@ -75,7 +75,7 @@ Version: <n>   Last updated: <date>   Owner: <name>   Next review: <date>
 ## 12. Change log                (version, date, change, by)
 ```
 
-Then tell the user how to make it available to every skill: add the file to a Claude Project's knowledge (or a ChatGPT Project / Copilot agent), or attach it at the start of a chat.
+Then tell the user how to make it available to every skill: add the file to their AI assistant's project knowledge (a project, workspace or similar shared-files feature), or attach it at the start of a chat.
 
 Start the chat reply with a 3 to 5 line summary: what was captured, how many items are still `TO CONFIRM`, any conflicts found, and the review date.
 
@@ -83,7 +83,7 @@ Start the chat reply with a 3 to 5 line summary: what was captured, how many ite
 - The profile holds confirmed facts and policies only; anything inferred is marked `TO CONFIRM` until the user confirms it
 - Never store passwords, API keys, full bank account numbers or IBANs (last 4 digits only), or personal data beyond names and roles
 - The profile describes the company; it never authorizes a posting, payment, approval or message
-- Claude prepares; a human reviews, approves and posts. Nothing is sent, posted or changed in a system without explicit user confirmation.
+- The AI assistant prepares; a human reviews, approves and posts. Nothing is sent, posted or changed in a system without explicit user confirmation.
 
 ## 6. Stop and escalate when
 - The approval matrix lets someone approve their own entries or payments, or has no approver for large manual entries

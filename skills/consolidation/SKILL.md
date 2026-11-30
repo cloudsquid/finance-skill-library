@@ -66,7 +66,7 @@ Start the chat reply with a 3 to 5 line summary for the controller: result, numb
 ## 5. Guardrails specific to this skill
 - Eliminate only reconciled intercompany amounts; unresolved differences are shown separately, not buried in an elimination
 - State the framework (IFRS 10, HGB §§ 300-307, US GAAP) and the consolidation method for each entity
-- Claude prepares; a human reviews, approves and posts. Nothing is sent, posted or changed in a system without explicit user confirmation.
+- The AI assistant prepares; a human reviews, approves and posts. Nothing is sent, posted or changed in a system without explicit user confirmation.
 
 ## 6. Stop and escalate when
 - CTA proof does not agree

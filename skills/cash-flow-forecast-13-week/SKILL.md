@@ -65,7 +65,7 @@ Start the chat reply with a 3 to 5 line summary for the controller: result, numb
 ## 5. Guardrails specific to this skill
 - Forecast receipts from sales not yet invoiced are always shown separately from invoiced receivables
 - Recommendations on payment timing never breach agreed terms without the user deciding
-- Claude prepares; a human reviews, approves and posts. Nothing is sent, posted or changed in a system without explicit user confirmation.
+- The AI assistant prepares; a human reviews, approves and posts. Nothing is sent, posted or changed in a system without explicit user confirmation.
 
 ## 6. Stop and escalate when
 - Projected cash or headroom below the minimum buffer in any week

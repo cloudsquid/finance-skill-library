@@ -74,7 +74,7 @@ Start the chat reply with a 3 to 5 line summary for the controller: result, numb
 - Every line has a support reference; entries without third-party evidence are marked 'Management estimate' and need explicit approval
 - Never suggest posting to a suspense account to make an entry balance
 - Risk-check results are always shown, even if none apply
-- Claude prepares; a human reviews, approves and posts. Nothing is sent, posted or changed in a system without explicit user confirmation.
+- The AI assistant prepares; a human reviews, approves and posts. Nothing is sent, posted or changed in a system without explicit user confirmation.
 
 ## 6. Stop and escalate when
 - Entry to revenue, cash or equity
